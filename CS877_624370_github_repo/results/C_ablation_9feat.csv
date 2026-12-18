@@ -1,6 +1,0 @@
-,acc,prec,rec,f1
-"Full pipeline, authors' order",94.85,93.16,96.74,94.92
-Remove scaling,94.9,93.16,96.84,94.97
-Remove tuning (RF defaults),94.36,92.36,96.64,94.45
-Remove SMOTE (real patients),93.84,52.78,27.54,36.19
-Move SMOTE after split (fair order),90.07,31.07,46.38,37.21

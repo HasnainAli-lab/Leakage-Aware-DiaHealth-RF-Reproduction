@@ -1,9 +1,0 @@
-# Versions verified: scikit-learn 1.6.1 (Colab output).
-# Other versions were not recorded. Replace with the output of `pip freeze` from Colab.
-scikit-learn==1.6.1
-imbalanced-learn
-lime
-numpy
-pandas
-matplotlib
-streamlit

@@ -1,6 +1,0 @@
-model,train_s,latency_ms_per_patient,peak_python_mem_MB,pickle_KB,note
-LR,0.017,0.119,0.93,0.8,
-KNN,0.016,1.498,0.99,808.1,
-SVM,4.421,0.36,0.93,226.6,
-DT,0.074,0.155,0.77,73.9,tree nodes 909
-RF,7.414,16.429,1.11,29804.6,total tree nodes 371748
