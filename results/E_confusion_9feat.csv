@@ -1,0 +1,3 @@
+order,TN,FP,FN,TP,test_rows
+authors order,953,72,33,980,2038
+fair order,948,71,37,32,1088
